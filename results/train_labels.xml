@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="r045.jpg" width="480" height="300">
+    <box label="car" xtl="53.0" ytl="147.0" xbr="96.0" ybr="172.0" occluded="0" z_order="0" />
+    <box label="car" xtl="144.0" ytl="151.0" xbr="165.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="94.0" ytl="149.0" xbr="119.0" ybr="168.0" occluded="0" z_order="0" />
+    <box label="car" xtl="112.0" ytl="146.0" xbr="139.0" ybr="166.0" occluded="0" z_order="0" />
+    <box label="car" xtl="0.0" ytl="147.0" xbr="47.0" ybr="177.0" occluded="0" z_order="0" />
+    <box label="car" xtl="139.0" ytl="144.0" xbr="161.0" ybr="162.0" occluded="0" z_order="0" />
+    <box label="car" xtl="32.0" ytl="152.0" xbr="48.0" ybr="170.0" occluded="0" z_order="0" />
+  </image>
+  <image id="1" name="r046.jpg" width="480" height="300">
+    <box label="car" xtl="23.0" ytl="133.0" xbr="80.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="155.0" ytl="134.0" xbr="172.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="car" xtl="222.0" ytl="111.0" xbr="292.0" ybr="182.0" occluded="0" z_order="0" />
+    <box label="car" xtl="114.0" ytl="127.0" xbr="158.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="344.0" ytl="127.0" xbr="412.0" ybr="155.0" occluded="0" z_order="0" />
+  </image>
+  <image id="2" name="r047.jpg" width="480" height="300">
+    <box label="car" xtl="0.0" ytl="130.0" xbr="68.0" ybr="227.0" occluded="0" z_order="0" />
+    <box label="car" xtl="372.0" ytl="133.0" xbr="474.0" ybr="196.0" occluded="0" z_order="0" />
+    <box label="car" xtl="182.0" ytl="142.0" xbr="199.0" ybr="155.0" occluded="0" z_order="0" />
+    <box label="car" xtl="441.0" ytl="147.0" xbr="480.0" ybr="210.0" occluded="0" z_order="0" />
+    <box label="car" xtl="246.0" ytl="140.0" xbr="266.0" ybr="154.0" occluded="0" z_order="0" />
+  </image>
+  <image id="3" name="r048.jpg" width="480" height="300">
+    <box label="car" xtl="23.0" ytl="136.0" xbr="131.0" ybr="194.0" occluded="0" z_order="0" />
+    <box label="car" xtl="7" ytl="137" xbr="32" ybr="176" occluded="0" z_order="0" />
+    <box label="car" xtl="206.0" ytl="138.0" xbr="230.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="152.0" ytl="139.0" xbr="188.0" ybr="166.0" occluded="0" z_order="0" />
+    <box label="car" xtl="111.0" ytl="136.0" xbr="144.0" ybr="161.0" occluded="0" z_order="0" />
+    <box label="car" xtl="143.0" ytl="141.0" xbr="156.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="car" xtl="198.0" ytl="140.0" xbr="210.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="car" xtl="238.0" ytl="140.0" xbr="260.0" ybr="151.0" occluded="0" z_order="0" />
+  </image>
+  <image id="4" name="r049.jpg" width="480" height="300">
+    <box label="car" xtl="310.0" ytl="139.0" xbr="397.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="person" xtl="409.0" ytl="135.0" xbr="416.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="person" xtl="403.0" ytl="132.0" xbr="410.0" ybr="157.0" occluded="0" z_order="0" />
+  </image>
+  <image id="5" name="r050.jpg" width="480" height="300">
+    <box label="car" xtl="198.0" ytl="144.0" xbr="215.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="333.0" ytl="133.0" xbr="369.0" ybr="153.0" occluded="0" z_order="0" />
+  </image>
+  <image id="6" name="r051.jpg" width="480" height="300">
+    <box label="car" xtl="219.0" ytl="138.0" xbr="244.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="person" xtl="341.0" ytl="120.0" xbr="351.0" ybr="150.0" occluded="0" z_order="0" />
+    <box label="person" xtl="356.0" ytl="117.0" xbr="366.0" ybr="149.0" occluded="0" z_order="0" />
+  </image>
+  <image id="7" name="r052.jpg" width="480" height="300">
+    <box label="car" xtl="61.0" ytl="154.0" xbr="104.0" ybr="170.0" occluded="0" z_order="0" />
+    <box label="car" xtl="198.0" ytl="152.0" xbr="220.0" ybr="169.0" occluded="0" z_order="0" />
+    <box label="car" xtl="161.0" ytl="153.0" xbr="187.0" ybr="169.0" occluded="0" z_order="0" />
+    <box label="car" xtl="127.0" ytl="148.0" xbr="157.0" ybr="170.0" occluded="0" z_order="0" />
+    <box label="person" xtl="436.0" ytl="147.0" xbr="444.0" ybr="168.0" occluded="0" z_order="0" />
+    <box label="car" xtl="154.0" ytl="151.0" xbr="167.0" ybr="168.0" occluded="0" z_order="0" />
+  </image>
+  <image id="8" name="r053.jpg" width="480" height="300">
+    <box label="car" xtl="279.0" ytl="112.0" xbr="318.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="362.0" ytl="144.0" xbr="383.0" ybr="159.0" occluded="0" z_order="0" />
+  </image>
+  <image id="9" name="r054.jpg" width="480" height="300">
+    <box label="car" xtl="171.0" ytl="142.0" xbr="203.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="226.0" ytl="138.0" xbr="255.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="312.0" ytl="111.0" xbr="413.0" ybr="192.0" occluded="0" z_order="0" />
+    <box label="car" xtl="0.0" ytl="121.0" xbr="113.0" ybr="221.0" occluded="0" z_order="0" />
+  </image>
+  <image id="10" name="r055.jpg" width="480" height="300">
+    <box label="car" xtl="225.0" ytl="141.0" xbr="242.0" ybr="155.0" occluded="0" z_order="0" />
+    <box label="car" xtl="257.0" ytl="138.0" xbr="277.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="car" xtl="382.0" ytl="82.0" xbr="480.0" ybr="232.0" occluded="0" z_order="0" />
+  </image>
+  <image id="11" name="r056.jpg" width="480" height="300">
+    <box label="car" xtl="202.0" ytl="133.0" xbr="310.0" ybr="221.0" occluded="0" z_order="0" />
+    <box label="car" xtl="300.0" ytl="135.0" xbr="322.0" ybr="153.0" occluded="0" z_order="0" />
+  </image>
+  <image id="12" name="r057.jpg" width="480" height="300">
+    <box label="car" xtl="253.0" ytl="141.0" xbr="267.0" ybr="152.0" occluded="0" z_order="0" />
+    <box label="car" xtl="65.0" ytl="145.0" xbr="93.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="car" xtl="224.0" ytl="141.0" xbr="244.0" ybr="149.0" occluded="0" z_order="0" />
+    <box label="car" xtl="210.0" ytl="139.0" xbr="224.0" ybr="150.0" occluded="0" z_order="0" />
+  </image>
+  <image id="13" name="r058.jpg" width="480" height="300">
+    <box label="car" xtl="207.0" ytl="129.0" xbr="299.0" ybr="199.0" occluded="0" z_order="0" />
+    <box label="car" xtl="126.0" ytl="137.0" xbr="152.0" ybr="151.0" occluded="0" z_order="0" />
+    <box label="car" xtl="106.0" ytl="139.0" xbr="129.0" ybr="152.0" occluded="0" z_order="0" />
+    <box label="car" xtl="160.0" ytl="137.0" xbr="185.0" ybr="149.0" occluded="0" z_order="0" />
+    <box label="car" xtl="292.0" ytl="136.0" xbr="310.0" ybr="148.0" occluded="0" z_order="0" />
+    <box label="person" xtl="342" ytl="124" xbr="353" ybr="164" occluded="0" z_order="0" />
+    <box label="person" xtl="326" ytl="123" xbr="342" ybr="164" occluded="0" z_order="0" />
+    <box label="person" xtl="372" ytl="123" xbr="387" ybr="163" occluded="0" z_order="0" />
+  </image>
+  <image id="14" name="r059.jpg" width="480" height="300">
+    <box label="car" xtl="241.0" ytl="133.0" xbr="270.0" ybr="158.0" occluded="0" z_order="0" />
+    <box label="car" xtl="111.0" ytl="138.0" xbr="129.0" ybr="149.0" occluded="0" z_order="0" />
+    <box label="car" xtl="90.0" ytl="138.0" xbr="107.0" ybr="151.0" occluded="0" z_order="0" />
+    <box label="car" xtl="62.0" ytl="136.0" xbr="91.0" ybr="151.0" occluded="0" z_order="0" />
+    <box label="car" xtl="166.0" ytl="138.0" xbr="185.0" ybr="147.0" occluded="0" z_order="0" />
+    <box label="car" xtl="48.0" ytl="141.0" xbr="64.0" ybr="152.0" occluded="0" z_order="0" />
+    <box label="car" xtl="147.0" ytl="139.0" xbr="163.0" ybr="148.0" occluded="0" z_order="0" />
+    <box label="car" xtl="10.0" ytl="139.0" xbr="45.0" ybr="154.0" occluded="0" z_order="0" />
+  </image>
+  <image id="15" name="r060.jpg" width="480" height="300">
+    <box label="car" xtl="30.0" ytl="113.0" xbr="151.0" ybr="198.0" occluded="0" z_order="0" />
+    <box label="car" xtl="144.0" ytl="142.0" xbr="161.0" ybr="155.0" occluded="0" z_order="0" />
+  </image>
+  <image id="16" name="r061.jpg" width="480" height="300">
+    <box label="car" xtl="34.0" ytl="123.0" xbr="242.0" ybr="210.0" occluded="0" z_order="0" />
+    <box label="car" xtl="257.0" ytl="131.0" xbr="410.0" ybr="185.0" occluded="0" z_order="0" />
+  </image>
+  <image id="17" name="r062.jpg" width="480" height="300">
+    <box label="car" xtl="0.0" ytl="121.0" xbr="43.0" ybr="218.0" occluded="0" z_order="0" />
+    <box label="car" xtl="418.0" ytl="147.0" xbr="480.0" ybr="156.0" occluded="0" z_order="0" />
+  </image>
+  <image id="18" name="r063.jpg" width="480" height="300">
+    <box label="car" xtl="366.0" ytl="123.0" xbr="461.0" ybr="180.0" occluded="0" z_order="0" />
+    <box label="person" xtl="49.0" ytl="137.0" xbr="63.0" ybr="179.0" occluded="0" z_order="0" />
+    <box label="car" xtl="214.0" ytl="135.0" xbr="253.0" ybr="168.0" occluded="0" z_order="0" />
+  </image>
+  <image id="19" name="r064.jpg" width="480" height="300">
+    <box label="car" xtl="64.0" ytl="140.0" xbr="155.0" ybr="194.0" occluded="0" z_order="0" />
+    <box label="car" xtl="147.0" ytl="147.0" xbr="168.0" ybr="163.0" occluded="0" z_order="0" />
+    <box label="car" xtl="428.0" ytl="135.0" xbr="464.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="car" xtl="162.0" ytl="143.0" xbr="183.0" ybr="160.0" occluded="0" z_order="0" />
+    <box label="car" xtl="206.0" ytl="143.0" xbr="222.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="450.0" ytl="136.0" xbr="480.0" ybr="147.0" occluded="0" z_order="0" />
+  </image>
+  <image id="20" name="r065.jpg" width="480" height="300">
+    <box label="car" xtl="239.0" ytl="140.0" xbr="257.0" ybr="156.0" occluded="0" z_order="0" />
+  </image>
+  <image id="21" name="r066.jpg" width="480" height="300">
+    <box label="car" xtl="283.0" ytl="127.0" xbr="471.0" ybr="213.0" occluded="0" z_order="0" />
+    <box label="car" xtl="140.0" ytl="145.0" xbr="170.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="car" xtl="196.0" ytl="146.0" xbr="222.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="241.0" ytl="145.0" xbr="263.0" ybr="158.0" occluded="0" z_order="0" />
+  </image>
+  <image id="22" name="r067.jpg" width="480" height="300">
+    <box label="car" xtl="170.0" ytl="140.0" xbr="201.0" ybr="165.0" occluded="0" z_order="0" />
+    <box label="car" xtl="234.0" ytl="132.0" xbr="249.0" ybr="150.0" occluded="0" z_order="0" />
+    <box label="car" xtl="0.0" ytl="163.0" xbr="18.0" ybr="186.0" occluded="0" z_order="0" />
+    <box label="car" xtl="263.0" ytl="130.0" xbr="293.0" ybr="160.0" occluded="0" z_order="0" />
+    <box label="person" xtl="325.0" ytl="135.0" xbr="334.0" ybr="162.0" occluded="0" z_order="0" />
+    <box label="car" xtl="345.0" ytl="136.0" xbr="368.0" ybr="154.0" occluded="0" z_order="0" />
+  </image>
+  <image id="23" name="r068.jpg" width="480" height="300">
+    <box label="car" xtl="292.0" ytl="138.0" xbr="335.0" ybr="167.0" occluded="0" z_order="0" />
+    <box label="car" xtl="133.0" ytl="138.0" xbr="165.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="237.0" ytl="140.0" xbr="258.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="35.0" ytl="130.0" xbr="116.0" ybr="183.0" occluded="0" z_order="0" />
+    <box label="car" xtl="278.0" ytl="139.0" xbr="301.0" ybr="161.0" occluded="0" z_order="0" />
+    <box label="car" xtl="179.0" ytl="143.0" xbr="192.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="car" xtl="271.0" ytl="141.0" xbr="284.0" ybr="158.0" occluded="0" z_order="0" />
+    <box label="car" xtl="162.0" ytl="142.0" xbr="174.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="172.0" ytl="142.0" xbr="182.0" ybr="158.0" occluded="0" z_order="0" />
+  </image>
+  <image id="24" name="r069.jpg" width="480" height="300">
+    <box label="car" xtl="321.0" ytl="138.0" xbr="374.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="168.0" ytl="140.0" xbr="191.0" ybr="158.0" occluded="0" z_order="0" />
+    <box label="car" xtl="15.0" ytl="148.0" xbr="51.0" ybr="165.0" occluded="0" z_order="0" />
+    <box label="car" xtl="86.0" ytl="143.0" xbr="107.0" ybr="160.0" occluded="0" z_order="0" />
+    <box label="car" xtl="49.0" ytl="146.0" xbr="74.0" ybr="162.0" occluded="0" z_order="0" />
+    <box label="car" xtl="370.0" ytl="138.0" xbr="414.0" ybr="155.0" occluded="0" z_order="0" />
+    <box label="car" xtl="104.0" ytl="139.0" xbr="153.0" ybr="180.0" occluded="0" z_order="0" />
+    <box label="car" xtl="462.0" ytl="135.0" xbr="480.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="car" xtl="148.0" ytl="145.0" xbr="162.0" ybr="158.0" occluded="0" z_order="0" />
+    <box label="car" xtl="275.0" ytl="141.0" xbr="309.0" ybr="154.0" occluded="0" z_order="0" />
+    <box label="car" xtl="405.0" ytl="135.0" xbr="462.0" ybr="158.0" occluded="0" z_order="0" />
+    <box label="car" xtl="66.0" ytl="143.0" xbr="83.0" ybr="157.0" occluded="0" z_order="0" />
+  </image>
+  <image id="25" name="r071.jpg" width="480" height="300">
+    <box label="car" xtl="317.0" ytl="139.0" xbr="334.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="person" xtl="437.0" ytl="129.0" xbr="455.0" ybr="169.0" occluded="0" z_order="0" />
+  </image>
+  <image id="26" name="r073.jpg" width="480" height="300">
+    <box label="car" xtl="216.0" ytl="141.0" xbr="239.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="car" xtl="184.0" ytl="140.0" xbr="207.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="249.0" ytl="132.0" xbr="302.0" ybr="168.0" occluded="0" z_order="0" />
+    <box label="car" xtl="129.0" ytl="140.0" xbr="144.0" ybr="153.0" occluded="0" z_order="0" />
+    <box label="person" xtl="445.0" ytl="127.0" xbr="463.0" ybr="173.0" occluded="0" z_order="0" />
+    <box label="car" xtl="203.0" ytl="139.0" xbr="215.0" ybr="151.0" occluded="0" z_order="0" />
+  </image>
+  <image id="27" name="r075.jpg" width="480" height="300">
+    <box label="car" xtl="59.0" ytl="143.0" xbr="123.0" ybr="189.0" occluded="0" z_order="0" />
+    <box label="car" xtl="0.0" ytl="121.0" xbr="64.0" ybr="208.0" occluded="0" z_order="0" />
+    <box label="car" xtl="257.0" ytl="141.0" xbr="290.0" ybr="164.0" occluded="0" z_order="0" />
+    <box label="car" xtl="350.0" ytl="136.0" xbr="460.0" ybr="195.0" occluded="0" z_order="0" />
+    <box label="car" xtl="130.0" ytl="144.0" xbr="161.0" ybr="169.0" occluded="0" z_order="0" />
+    <box label="car" xtl="121.0" ytl="146.0" xbr="134.0" ybr="160.0" occluded="0" z_order="0" />
+    <box label="car" xtl="306.0" ytl="141.0" xbr="344.0" ybr="172.0" occluded="0" z_order="0" />
+    <box label="car" xtl="181.0" ytl="145.0" xbr="195.0" ybr="156.0" occluded="0" z_order="0" />
+    <box label="person" xtl="241.0" ytl="142.0" xbr="249.0" ybr="160.0" occluded="0" z_order="0" />
+    <box label="car" xtl="299.0" ytl="147.0" xbr="309.0" ybr="168.0" occluded="0" z_order="0" />
+  </image>
+  <image id="28" name="r077.jpg" width="480" height="300">
+    <box label="car" xtl="328.0" ytl="142.0" xbr="384.0" ybr="178.0" occluded="0" z_order="0" />
+    <box label="car" xtl="31.0" ytl="144.0" xbr="94.0" ybr="168.0" occluded="0" z_order="0" />
+    <box label="car" xtl="169.0" ytl="127.0" xbr="288.0" ybr="228.0" occluded="0" z_order="0" />
+    <box label="car" xtl="310.0" ytl="134.0" xbr="350.0" ybr="169.0" occluded="0" z_order="0" />
+    <box label="car" xtl="292.0" ytl="141.0" xbr="315.0" ybr="161.0" occluded="0" z_order="0" />
+    <box label="car" xtl="454.0" ytl="132.0" xbr="480.0" ybr="175.0" occluded="0" z_order="0" />
+    <box label="car" xtl="240" ytl="124" xbr="284" ybr="151" occluded="0" z_order="0" />
+  </image>
+  <image id="29" name="r079.jpg" width="480" height="300">
+    <box label="car" xtl="48.0" ytl="147.0" xbr="84.0" ybr="167.0" occluded="0" z_order="0" />
+    <box label="car" xtl="240.0" ytl="138.0" xbr="265.0" ybr="159.0" occluded="0" z_order="0" />
+    <box label="car" xtl="270.0" ytl="143.0" xbr="292.0" ybr="157.0" occluded="0" z_order="0" />
+    <box label="car" xtl="104.0" ytl="148.0" xbr="125.0" ybr="161.0" occluded="0" z_order="0" />
+    <box label="car" xtl="124.0" ytl="146.0" xbr="145.0" ybr="155.0" occluded="0" z_order="0" />
+    <box label="car" xtl="288.0" ytl="144.0" xbr="317.0" ybr="162.0" occluded="0" z_order="0" />
+    <box label="car" xtl="412.0" ytl="115.0" xbr="480.0" ybr="209.0" occluded="0" z_order="0" />
+    <box label="car" xtl="144.0" ytl="143.0" xbr="165.0" ybr="156.0" occluded="0" z_order="0" />
+  </image>
+</annotations>

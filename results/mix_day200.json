@@ -1,0 +1,81 @@
+{
+  "name": "mix_day200",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: thêm 200 ảnh CARLA ban ngày đã lọc giúp tăng khả năng nhận diện người nhờ dữ liệu đa dạng hơn real_only.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 119,
+  "labels": "f553e8602269",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 8,
+        "fp": 8,
+        "ap50": 31.9,
+        "recall": 33.3,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 61,
+        "fp": 15,
+        "ap50": 65.2,
+        "recall": 56.0,
+        "precision": 80.3
+      },
+      "all": {
+        "support": 133,
+        "tp": 69,
+        "fp": 23,
+        "ap50": 48.5,
+        "recall": 51.9,
+        "precision": 75.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

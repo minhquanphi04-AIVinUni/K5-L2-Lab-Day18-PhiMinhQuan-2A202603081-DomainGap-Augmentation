@@ -1,0 +1,83 @@
+{
+  "name": "balanced100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Sau khi mix_day100_flip chi tang nhe, lap anh that 3 lan de kiem tra gia thuyet synthetic lan at du lieu that; giu nguyen 100 synth va fliplr 0.5.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 127,
+  "labels": "f553e8602269",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 9,
+        "fp": 8,
+        "ap50": 38.6,
+        "recall": 37.5,
+        "precision": 52.9
+      },
+      "car": {
+        "support": 109,
+        "tp": 59,
+        "fp": 19,
+        "ap50": 63.2,
+        "recall": 54.1,
+        "precision": 75.6
+      },
+      "all": {
+        "support": 133,
+        "tp": 68,
+        "fp": 27,
+        "ap50": 50.9,
+        "recall": 51.1,
+        "precision": 71.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.1,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

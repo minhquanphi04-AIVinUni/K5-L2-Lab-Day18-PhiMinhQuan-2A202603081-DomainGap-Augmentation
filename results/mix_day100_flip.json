@@ -1,0 +1,83 @@
+{
+  "name": "mix_day100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: giữ tập 30 thật + 100 synthetic và thêm lật ngang 0.5 giúp giảm phụ thuộc hướng di chuyển.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 143,
+  "labels": "f553e8602269",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 11,
+        "fp": 6,
+        "ap50": 37.6,
+        "recall": 45.8,
+        "precision": 64.7
+      },
+      "car": {
+        "support": 109,
+        "tp": 61,
+        "fp": 16,
+        "ap50": 64.0,
+        "recall": 56.0,
+        "precision": 79.2
+      },
+      "all": {
+        "support": 133,
+        "tp": 72,
+        "fp": 22,
+        "ap50": 50.8,
+        "recall": 54.1,
+        "precision": 76.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giả thuyết: giữ tập 30 thật + 100 synthetic và thêm lật ngang 0.5 giúp giảm phụ thuộc hướng di chuyển."
+}

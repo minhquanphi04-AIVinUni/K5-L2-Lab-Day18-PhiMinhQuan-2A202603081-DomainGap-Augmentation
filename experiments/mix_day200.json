@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giả thuyết: thêm 200 ảnh CARLA ban ngày đã lọc giúp tăng khả năng nhận diện người nhờ dữ liệu đa dạng hơn real_only."
+}

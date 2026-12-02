@@ -1,0 +1,84 @@
+{
+  "name": "mix_day100_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: thêm mosaic 0.5 vào cấu hình lật ngang giúp học vật nhỏ và che khuất; cần kiểm tra box sau ghép.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 142,
+  "labels": "f553e8602269",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 12,
+        "fp": 8,
+        "ap50": 49.6,
+        "recall": 50.0,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 71,
+        "fp": 14,
+        "ap50": 71.6,
+        "recall": 65.1,
+        "precision": 83.5
+      },
+      "all": {
+        "support": 133,
+        "tp": 83,
+        "fp": 22,
+        "ap50": 60.6,
+        "recall": 62.4,
+        "precision": 79.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

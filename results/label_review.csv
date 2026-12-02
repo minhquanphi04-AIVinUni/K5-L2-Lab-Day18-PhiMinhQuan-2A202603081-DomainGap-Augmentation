@@ -1,0 +1,58 @@
+split,image,action,original_box_index,reason
+test_real,r011,delete,7,Cyclist excluded by Day18 class definition
+test_real,r011,delete,9,Cyclist excluded by Day18 class definition
+test_real,r012,delete,3,Cyclist excluded by Day18 class definition
+test_real,r014,delete,1,Cyclist excluded by Day18 class definition
+test_real,r018,delete,2,Cyclist excluded by Day18 class definition
+test_real,r025,delete,2,Cyclist excluded by Day18 class definition
+test_real,r031,delete,3,Cyclist excluded by Day18 class definition
+test_real,r033,delete,2,Cyclist excluded by Day18 class definition
+test_real,r034,delete,1,Cyclist excluded by Day18 class definition
+test_real,r019,delete,9,Ego vehicle hood is not a target car
+test_real,r030,delete,2,Ego vehicle hood is not a target car
+test_real,r011,add,10,Missed standing pedestrian beside person 2
+test_real,r014,edit,0,Tighten visible edge of truncated car
+test_real,r015,edit,1,Visible parked vehicle; remove area hidden by foreground car
+test_real,r015,edit,3,Tighten visible parked car
+test_real,r026,edit,5,Visible edge of left pedestrian
+test_real,r026,edit,6,Separate adjacent pedestrian
+test_real,r028,edit,2,Dark parked vehicle behind foreground pickup
+test_real,r028,edit,6,White vehicle partly behind silver sedan
+test_real,r028,edit,9,Visible white van at left frame edge
+test_real,r028,edit,12,Separate vehicle beside left van
+test_real,r032,edit,7,Split two adjacent vehicles; box 10 covers left one
+test_real,r032,edit,8,Visible car behind foreground vehicle
+real_train,r045,delete,7,"Ego vehicle hood/reflection, not another car"
+real_train,r047,delete,5,"Ego vehicle hood/reflection, not another car"
+real_train,r047,delete,6,"Ego vehicle hood/reflection, not another car"
+real_train,r049,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r050,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r050,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r053,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r053,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r054,delete,4,"Ego vehicle hood/reflection, not another car"
+real_train,r054,delete,5,"Ego vehicle hood/reflection, not another car"
+real_train,r056,delete,1,"Ego vehicle hood/reflection, not another car"
+real_train,r056,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r058,delete,6,"Ego vehicle hood/reflection, not another car"
+real_train,r058,delete,7,"Ego vehicle hood/reflection, not another car"
+real_train,r060,delete,1,"Ego vehicle hood/reflection, not another car"
+real_train,r061,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r061,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r062,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r062,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r064,delete,6,"Ego vehicle hood/reflection, not another car"
+real_train,r064,delete,7,"Ego vehicle hood/reflection, not another car"
+real_train,r066,delete,2,"Ego vehicle hood/reflection, not another car"
+real_train,r066,delete,3,"Ego vehicle hood/reflection, not another car"
+real_train,r067,delete,5,"Ego vehicle hood/reflection, not another car"
+real_train,r067,delete,6,"Ego vehicle hood/reflection, not another car"
+real_train,r068,delete,9,"Ego vehicle hood/reflection, not another car"
+real_train,r068,delete,10,"Ego vehicle hood/reflection, not another car"
+real_train,r069,delete,12,"Ego vehicle hood/reflection, not another car"
+real_train,r048,edit,1,Only visible portion behind foreground sedan
+real_train,r058,edit,5,Original pedestrian box missed upper body
+real_train,r058,add,9,Missed pedestrian crossing beside labeled person
+real_train,r058,add,10,Missed pedestrian on right crosswalk
+real_train,r058,delete,8,Duplicate small vehicle inside box 3
+real_train,r077,edit,6,Only visible roof and right side of van behind Prius

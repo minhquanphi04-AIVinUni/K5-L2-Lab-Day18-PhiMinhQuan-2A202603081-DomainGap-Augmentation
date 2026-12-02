@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giả thuyết: giảm từ 200 xuống 100 ảnh synthetic hạn chế lấn át 30 ảnh thật và tăng AP50 trên ảnh thật."
+}
